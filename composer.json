@@ -1,14 +1,17 @@
 {
     "name": "clesson-de/silverstripe-interval",
-    "description": "ISO-8601 interval field for SilverStripe 6 with user-friendly input and localized output formatting.",
+    "description": "ISO 8601 interval field for Silverstripe CMS: a database field type with user-friendly input and localised output.",
     "type": "silverstripe-vendormodule",
     "keywords": [
         "silverstripe",
+        "cms",
         "interval",
-        "date-interval",
         "iso-8601",
-        "php-interval"
+        "dateinterval",
+        "formfield"
     ],
+    "homepage": "https://github.com/clesson-de/silverstripe-interval",
+    "license": "BSD-3-Clause",
     "authors": [
         {
             "name": "Kai Feldmaier",
@@ -16,10 +19,16 @@
             "homepage": "https://clesson.de"
         }
     ],
-    "license": "BSD-3-Clause",
+    "support": {
+        "issues": "https://github.com/clesson-de/silverstripe-interval/issues",
+        "source": "https://github.com/clesson-de/silverstripe-interval"
+    },
     "require": {
         "php": "^8.2",
         "silverstripe/framework": "^6"
+    },
+    "require-dev": {
+        "clesson-de/silverstripe-codeguard": "^0.0.3"
     },
     "autoload": {
         "psr-4": {
@@ -31,15 +40,12 @@
             "client"
         ]
     },
-    "prefer-stable": true,
-    "minimum-stability": "dev",
-    "require-dev": {
-        "clesson-de/silverstripe-codeguard": "^0.0.3"
-    },
     "config": {
         "allow-plugins": {
             "composer/installers": true,
             "silverstripe/vendor-plugin": true
         }
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
