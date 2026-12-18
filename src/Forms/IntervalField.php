@@ -24,14 +24,28 @@ use SilverStripe\Model\List\ArrayList;
  */
 class IntervalField extends TextField
 {
+    /** Input for years. */
     public const UNIT_YEARS   = 'Years';
+
+    /** Input for months. */
     public const UNIT_MONTHS  = 'Months';
+
+    /** Input for weeks. */
     public const UNIT_WEEKS   = 'Weeks';
+
+    /** Input for days. */
     public const UNIT_DAYS    = 'Days';
+
+    /** Input for hours. */
     public const UNIT_HOURS   = 'Hours';
+
+    /** Input for minutes. */
     public const UNIT_MINUTES = 'Minutes';
+
+    /** Input for seconds. */
     public const UNIT_SECONDS = 'Seconds';
 
+    /** All supported units in their canonical order, from largest to smallest. */
     private const ALL_UNITS = [
         self::UNIT_YEARS,
         self::UNIT_MONTHS,
@@ -123,7 +137,7 @@ class IntervalField extends TextField
     /**
      * @inheritdoc
      */
-    public function setValue($value, $record = null)
+    public function setValue($value, $record = null): static
     {
         if (is_array($value)) {
             // From POST data: ['Years' => '2', 'Months' => '0', ...]

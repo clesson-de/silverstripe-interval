@@ -1,3 +1,6 @@
+---
+Name: interval-config
+---
 SilverStripe\Admin\LeftAndMain:
   extra_requirements_css:
     - 'clesson-de/silverstripe-interval: client/css/interval-field.css'

@@ -25,14 +25,22 @@
     },
     "require": {
         "php": "^8.2",
-        "silverstripe/framework": "^6"
+        "silverstripe/framework": "^6",
+        "silverstripe/admin": "^3"
     },
     "require-dev": {
-        "clesson-de/silverstripe-codeguard": "^0.0.3"
+        "clesson-de/silverstripe-codeguard": "^0.0.3",
+        "phpunit/phpunit": "^11",
+        "silverstripe/sqlite3": "^4"
     },
     "autoload": {
         "psr-4": {
             "Clesson\\Silverstripe\\Interval\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Clesson\\Silverstripe\\Interval\\Tests\\": "tests/"
         }
     },
     "extra": {
@@ -43,7 +51,8 @@
     "config": {
         "allow-plugins": {
             "composer/installers": true,
-            "silverstripe/vendor-plugin": true
+            "silverstripe/vendor-plugin": true,
+            "silverstripe/recipe-plugin": true
         }
     },
     "minimum-stability": "dev",
